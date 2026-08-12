@@ -79,7 +79,7 @@ A production-ready, enterprise-grade distributed task processing system built wi
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/taskflow.git
+git clone https://github.com/NavyaThellapati/Enterprise-Workflow-Automation-Job-Processing-System.git
 cd taskflow
 
 # Copy environment variables
@@ -411,9 +411,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 For questions and support:
 -  Email: support@taskflow.dev
 -  Discord: [Join our community](https://discord.gg/taskflow)
--  Issues: [GitHub Issues](https://github.com/yourusername/taskflow/issues)
+-  Issues: [GitHub Issues](https://github.com/NavyaThellapati/Enterprise-Workflow-Automation-Job-Processing-System/issues)
 
 ---
 
 **⭐ If you find this project useful, please consider giving it a star on GitHub!**
-

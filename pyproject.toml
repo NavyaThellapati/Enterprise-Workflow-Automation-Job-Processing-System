@@ -67,10 +67,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/taskflow"
-Documentation = "https://github.com/yourusername/taskflow#readme"
-Repository = "https://github.com/yourusername/taskflow"
-Issues = "https://github.com/yourusername/taskflow/issues"
+Homepage = "https://github.com/NavyaThellapati/Enterprise-Workflow-Automation-Job-Processing-System"
+Documentation = "https://github.com/NavyaThellapati/Enterprise-Workflow-Automation-Job-Processing-System#readme"
+Repository = "https://github.com/NavyaThellapati/Enterprise-Workflow-Automation-Job-Processing-System"
+Issues = "https://github.com/NavyaThellapati/Enterprise-Workflow-Automation-Job-Processing-System/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["app"]
